@@ -1,2 +1,33 @@
-# DSA-Journey
-My daily C++ Data Structures and Algorithms practice — LeetCode solutions, problem-solving patterns, complexity analysis, and revision notes.
+# DSA Journey
+
+My C++ data structures and algorithms practice, focused on understanding problem-solving patterns rather than memorizing solutions.
+
+## Daily practice
+
+- Solve one LeetCode problem or revisit a previously solved problem.
+- Attempt independently before looking at hints.
+- Record the approach, time complexity, space complexity, and key takeaway.
+- Revisit difficult problems after 1, 3, and 7 days.
+
+## Roadmap
+
+- [ ] Arrays and hashing
+- [ ] Two pointers
+- [ ] Sliding window
+- [ ] Binary search
+- [ ] Linked lists
+- [ ] Stacks and queues
+- [ ] Trees and heaps
+- [ ] Backtracking
+- [ ] Graphs
+- [ ] Dynamic programming
+
+## Resources
+
+- [LeetCode](https://leetcode.com/problemset/)
+- [NeetCode roadmap](https://neetcode.io/roadmap)
+- [Striver's A2Z DSA Sheet](https://takeuforward.org/prep-hub/strivers-a2z-dsa-sheet)
+
+## Goal
+
+Build consistency, strengthen fundamentals, and learn to solve unfamiliar problems independently.
