@@ -47,6 +47,7 @@ Build consistency, strengthen fundamentals, and learn to solve unfamiliar proble
 | ------- |
 | [0001-two-sum](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0001-two-sum) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [1480-running-sum-of-1d-array](https://github.com/Chethanshxtty/DSA-Journey/tree/master/1480-running-sum-of-1d-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -55,4 +56,8 @@ Build consistency, strengthen fundamentals, and learn to solve unfamiliar proble
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0001-two-sum) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/Chethanshxtty/DSA-Journey/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
