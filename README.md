@@ -67,6 +67,7 @@ Build consistency, strengthen fundamentals, and learn to solve unfamiliar proble
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0020-valid-parentheses) |
+| [0125-valid-palindrome](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0242-valid-anagram) |
 ## Sorting
 |  |
@@ -80,4 +81,8 @@ Build consistency, strengthen fundamentals, and learn to solve unfamiliar proble
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0020-valid-parentheses) |
+## Two Pointers
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
