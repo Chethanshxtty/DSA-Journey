@@ -39,6 +39,7 @@ Build consistency, strengthen fundamentals, and learn to solve unfamiliar proble
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0141-linked-list-cycle](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0206-reverse-linked-list) |
 ## Recursion
 |  |
@@ -59,6 +60,7 @@ Build consistency, strengthen fundamentals, and learn to solve unfamiliar proble
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0001-two-sum) |
+| [0141-linked-list-cycle](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0141-linked-list-cycle) |
 | [0242-valid-anagram](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0242-valid-anagram) |
 ## Prefix Sum
 |  |
@@ -86,4 +88,9 @@ Build consistency, strengthen fundamentals, and learn to solve unfamiliar proble
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0125-valid-palindrome) |
+| [0141-linked-list-cycle](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0141-linked-list-cycle) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
