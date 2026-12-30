@@ -22,6 +22,10 @@ My C++ data structures and algorithms practice, focused on understanding problem
 - [ ] Graphs
 - [ ] Dynamic programming
 
+## Revision notes
+
+- [Linked-list revision guide](notes/linked-list-revision.md)
+
 ## Resources
 
 - [LeetCode](https://leetcode.com/problemset/)
