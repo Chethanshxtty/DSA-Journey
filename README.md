@@ -9,6 +9,13 @@ My C++ data structures and algorithms practice, focused on understanding problem
 - Record the approach, time complexity, space complexity, and key takeaway.
 - Revisit difficult problems after 1, 3, and 7 days.
 
+## Using the solutions
+
+- Open a problem folder from the topic index and read its problem description before checking the C++ solution.
+- On LeetCode, submit the solution using the provided `Solution` class signature. Types such as `ListNode` are supplied by the platform.
+- To test locally, create a small driver with `main()`, include the required standard headers, define any judge-provided node types, and call the solution method with your own test inputs. Compile the driver with a C++17 or later compiler (for example, `g++ -std=c++17 test.cpp -o test`). The saved submission snippets are not standalone executable programs.
+- Check an empty input, a small example, and an edge case where applicable before recording the approach and complexity.
+
 ## Roadmap
 
 - [ ] Arrays and hashing
