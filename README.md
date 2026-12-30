@@ -37,64 +37,64 @@ Build consistency, strengthen fundamentals, and learn to solve unfamiliar proble
 ## Linked List
 |  |
 | ------- |
-| [0021-merge-two-sorted-lists](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0021-merge-two-sorted-lists) |
-| [0083-remove-duplicates-from-sorted-list](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0083-remove-duplicates-from-sorted-list) |
-| [0141-linked-list-cycle](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0141-linked-list-cycle) |
-| [0203-remove-linked-list-elements](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0203-remove-linked-list-elements) |
-| [0206-reverse-linked-list](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0206-reverse-linked-list) |
-| [0876-middle-of-the-linked-list](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0876-middle-of-the-linked-list) |
+| [0021-merge-two-sorted-lists](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0021-merge-two-sorted-lists) |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0083-remove-duplicates-from-sorted-list) |
+| [0141-linked-list-cycle](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0141-linked-list-cycle) |
+| [0203-remove-linked-list-elements](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0203-remove-linked-list-elements) |
+| [0206-reverse-linked-list](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0206-reverse-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
 | ------- |
-| [0021-merge-two-sorted-lists](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0021-merge-two-sorted-lists) |
-| [0203-remove-linked-list-elements](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0203-remove-linked-list-elements) |
-| [0206-reverse-linked-list](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0206-reverse-linked-list) |
+| [0021-merge-two-sorted-lists](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0021-merge-two-sorted-lists) |
+| [0203-remove-linked-list-elements](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0203-remove-linked-list-elements) |
+| [0206-reverse-linked-list](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0206-reverse-linked-list) |
 ## Array
 |  |
 | ------- |
-| [0001-two-sum](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0001-two-sum) |
-| [0121-best-time-to-buy-and-sell-stock](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0121-best-time-to-buy-and-sell-stock) |
-| [1480-running-sum-of-1d-array](https://github.com/Chethanshxtty/DSA-Journey/tree/master/1480-running-sum-of-1d-array) |
+| [0001-two-sum](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0001-two-sum) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0121-best-time-to-buy-and-sell-stock) |
+| [1480-running-sum-of-1d-array](https://github.com/Chethanshxtty/DSA-Journey/tree/main/1480-running-sum-of-1d-array) |
 ## Dynamic Programming
 |  |
 | ------- |
-| [0121-best-time-to-buy-and-sell-stock](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0121-best-time-to-buy-and-sell-stock) |
 ## Hash Table
 |  |
 | ------- |
-| [0001-two-sum](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0001-two-sum) |
-| [0141-linked-list-cycle](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0141-linked-list-cycle) |
-| [0242-valid-anagram](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0242-valid-anagram) |
+| [0001-two-sum](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0001-two-sum) |
+| [0141-linked-list-cycle](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0141-linked-list-cycle) |
+| [0242-valid-anagram](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0242-valid-anagram) |
 ## Prefix Sum
 |  |
 | ------- |
-| [1480-running-sum-of-1d-array](https://github.com/Chethanshxtty/DSA-Journey/tree/master/1480-running-sum-of-1d-array) |
+| [1480-running-sum-of-1d-array](https://github.com/Chethanshxtty/DSA-Journey/tree/main/1480-running-sum-of-1d-array) |
 ## String
 |  |
 | ------- |
-| [0020-valid-parentheses](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0020-valid-parentheses) |
-| [0125-valid-palindrome](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0125-valid-palindrome) |
-| [0242-valid-anagram](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0242-valid-anagram) |
+| [0020-valid-parentheses](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0020-valid-parentheses) |
+| [0125-valid-palindrome](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0242-valid-anagram) |
 ## Sorting
 |  |
 | ------- |
-| [0242-valid-anagram](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0242-valid-anagram) |
+| [0242-valid-anagram](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0242-valid-anagram) |
 ## Stack
 |  |
 | ------- |
-| [0020-valid-parentheses](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0020-valid-parentheses) |
+| [0020-valid-parentheses](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0020-valid-parentheses) |
 ## Bracket Sequences
 |  |
 | ------- |
-| [0020-valid-parentheses](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0020-valid-parentheses) |
+| [0020-valid-parentheses](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0020-valid-parentheses) |
 ## Two Pointers
 |  |
 | ------- |
-| [0125-valid-palindrome](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0125-valid-palindrome) |
-| [0141-linked-list-cycle](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0141-linked-list-cycle) |
-| [0876-middle-of-the-linked-list](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0876-middle-of-the-linked-list) |
+| [0125-valid-palindrome](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0125-valid-palindrome) |
+| [0141-linked-list-cycle](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0141-linked-list-cycle) |
+| [0876-middle-of-the-linked-list](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0876-middle-of-the-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
-| [0141-linked-list-cycle](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0141-linked-list-cycle) |
+| [0141-linked-list-cycle](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
