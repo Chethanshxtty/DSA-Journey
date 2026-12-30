@@ -41,6 +41,7 @@ Build consistency, strengthen fundamentals, and learn to solve unfamiliar proble
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0206-reverse-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
 | ------- |
@@ -89,6 +90,7 @@ Build consistency, strengthen fundamentals, and learn to solve unfamiliar proble
 | ------- |
 | [0125-valid-palindrome](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0141-linked-list-cycle) |
+| [0876-middle-of-the-linked-list](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0876-middle-of-the-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
