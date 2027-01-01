@@ -64,6 +64,7 @@ Build consistency, strengthen fundamentals, and learn to solve unfamiliar proble
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0001-two-sum) |
+| [0027-remove-element](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0027-remove-element) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0121-best-time-to-buy-and-sell-stock) |
 | [1480-running-sum-of-1d-array](https://github.com/Chethanshxtty/DSA-Journey/tree/main/1480-running-sum-of-1d-array) |
 ## Dynamic Programming
@@ -101,6 +102,7 @@ Build consistency, strengthen fundamentals, and learn to solve unfamiliar proble
 ## Two Pointers
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0027-remove-element) |
 | [0125-valid-palindrome](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0141-linked-list-cycle) |
 | [0876-middle-of-the-linked-list](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0876-middle-of-the-linked-list) |
