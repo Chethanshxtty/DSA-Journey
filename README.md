@@ -67,6 +67,7 @@ Build consistency, strengthen fundamentals, and learn to solve unfamiliar proble
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0027-remove-element) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0121-best-time-to-buy-and-sell-stock) |
+| [0217-contains-duplicate](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0283-move-zeroes) |
 | [1480-running-sum-of-1d-array](https://github.com/Chethanshxtty/DSA-Journey/tree/main/1480-running-sum-of-1d-array) |
 ## Dynamic Programming
@@ -78,6 +79,7 @@ Build consistency, strengthen fundamentals, and learn to solve unfamiliar proble
 | ------- |
 | [0001-two-sum](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0141-linked-list-cycle) |
+| [0217-contains-duplicate](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0242-valid-anagram) |
 ## Prefix Sum
 |  |
@@ -92,6 +94,7 @@ Build consistency, strengthen fundamentals, and learn to solve unfamiliar proble
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0242-valid-anagram) |
 ## Stack
 |  |
