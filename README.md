@@ -69,6 +69,7 @@ Build consistency, strengthen fundamentals, and learn to solve unfamiliar proble
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0349-intersection-of-two-arrays) |
 | [1480-running-sum-of-1d-array](https://github.com/Chethanshxtty/DSA-Journey/tree/main/1480-running-sum-of-1d-array) |
 ## Dynamic Programming
 |  |
@@ -81,6 +82,7 @@ Build consistency, strengthen fundamentals, and learn to solve unfamiliar proble
 | [0141-linked-list-cycle](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0141-linked-list-cycle) |
 | [0217-contains-duplicate](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0242-valid-anagram) |
+| [0349-intersection-of-two-arrays](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0349-intersection-of-two-arrays) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -96,6 +98,7 @@ Build consistency, strengthen fundamentals, and learn to solve unfamiliar proble
 | ------- |
 | [0217-contains-duplicate](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0242-valid-anagram) |
+| [0349-intersection-of-two-arrays](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0349-intersection-of-two-arrays) |
 ## Stack
 |  |
 | ------- |
@@ -112,9 +115,14 @@ Build consistency, strengthen fundamentals, and learn to solve unfamiliar proble
 | [0125-valid-palindrome](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0141-linked-list-cycle) |
 | [0283-move-zeroes](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0349-intersection-of-two-arrays) |
 | [0876-middle-of-the-linked-list](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0876-middle-of-the-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Chethanshxtty/DSA-Journey/tree/main/0141-linked-list-cycle) |
+## Binary Search
+|  |
+| ------- |
+| [0349-intersection-of-two-arrays](https://github.com/Chethanshxtty/DSA-Journey/tree/master/0349-intersection-of-two-arrays) |
 <!---LeetCode Topics End-->
